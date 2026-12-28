@@ -1,0 +1,11 @@
+{
+  "name": "resume-site",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-28",
+  "keep_vars": true,
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "run_worker_first": ["/contact", "/contact/"]
+  }
+}

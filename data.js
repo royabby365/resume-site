@@ -149,21 +149,22 @@ const RESUME = {
       link: "https://doi.org/10.5281/zenodo.22017430",
     },
     {
-      title: "AFIM — a-fim.org",
+      title: "AFIM",
       detail:
-        "Business site for AFIM (a-fim.org) — static Astro site deployed via Cloudflare Workers.",
-      link: "https://github.com/royabby365/a-fim-home1",
+        "Abernathy Family Investments & Management LLC — veteran-owned family holding company overseeing operating ventures including Ironworks Cyber. Built the public site with Astro and deployed it on Cloudflare Workers.",
+      link: "https://a-fim.org/",
     },
     {
-      title: "Ironworks Cyber — ironworkscyber.com",
+      title: "Ironworks Cyber",
       detail:
-        "Cybersecurity consulting practice on Cloudflare Workers — GridRunner flagship product with ASD STIG-scoped scope (Win11/CUI). Contact: roy.abernathy@ironworkscyber.com.",
-      link: "https://github.com/royabby365/ironworkscyber-site",
+        "Veteran-owned cybersecurity software publisher behind GridRunner. Built and deployed the public site on Cloudflare Workers.",
+      link: "https://ironworkscyber.com/",
     },
     {
       title: "GridRunner",
       detail:
-        "ASD STIG-scoped product (initial scope: Win11/CUI; cloud treated separately). Individual seats: one user per seat; support approves transfers, reimages, and replacements — replacement keys retain original expiry.",
+        "Spreadsheet-driven desktop data entry with a local editor and simulator-first workflow for repeatable tasks. Initial ASD STIG scope targets Windows 11 / CUI environments; cloud deployments are separate.",
+      link: "https://ironworkscyber.com/gridrunner/",
     },
   ],
 
@@ -171,7 +172,7 @@ const RESUME = {
   foss: {
     title: "FOSS & Community Contributions",
     note:
-      "Open source isn't a side effect of the projects above — it's the point. Every project on this page ships with public source, and the tools below are maintained so the community can use, study, and build on them. This site is open too: the template that powers it is MIT-licensed and free to fork.",
+      "These open-source projects are available to use, study, and build on. The resume template behind this site is MIT-licensed and free to fork.",
     items: [
       {
         title: "SOC Resume Template (this site)",
