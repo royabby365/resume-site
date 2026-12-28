@@ -148,6 +148,23 @@ const RESUME = {
         "Whitepaper announcement — documenting the full AI-guided Juggernaut ARM64 case study: reverse engineering, asset extraction, and human-AI collaboration patterns. DOI: 10.5281/zenodo.22017430",
       link: "https://doi.org/10.5281/zenodo.22017430",
     },
+    {
+      title: "AFIM — a-fim.org",
+      detail:
+        "Business site for AFIM (a-fim.org) — static Astro site deployed via Cloudflare Workers.",
+      link: "https://github.com/royabby365/a-fim-home1",
+    },
+    {
+      title: "Ironworks Cyber — ironworkscyber.com",
+      detail:
+        "Cybersecurity consulting practice on Cloudflare Workers — GridRunner flagship product with ASD STIG-scoped scope (Win11/CUI). Contact: roy.abernathy@ironworkscyber.com.",
+      link: "https://github.com/royabby365/ironworkscyber-site",
+    },
+    {
+      title: "GridRunner",
+      detail:
+        "ASD STIG-scoped product (initial scope: Win11/CUI; cloud treated separately). Individual seats: one user per seat; support approves transfers, reimages, and replacements — replacement keys retain original expiry.",
+    },
   ],
 
   /* ---- FOSS & Community (rendered inside the Personal Projects section) ---- */
